@@ -1,0 +1,4 @@
+Manager janith U001 12345 12345 
+ 
+ Cashier kavindu U002 12345 12345 
+ Cashier imesh U002 12345 12345 
